@@ -1,0 +1,41 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.banistmo.reto'
+version = '1.0-SNAPSHOT'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'net.serenity-bdd:serenity-core:4.1.0'
+    testImplementation 'net.serenity-bdd:serenity-cucumber:4.1.0'
+    testImplementation 'net.serenity-bdd:serenity-screenplay:4.1.0'
+    testImplementation 'net.serenity-bdd:serenity-screenplay-webdriver:4.1.0'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.apache.pdfbox:pdfbox:3.0.3'
+    testImplementation 'org.slf4j:slf4j-simple:2.0.13'
+    testImplementation 'io.github.bonigarcia:webdrivermanager:5.9.2'
+}
+
+tasks.withType(Test) {
+    systemProperty 'file.encoding', 'UTF-8'
+    testLogging.showStandardStreams = true
+
+    tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+tasks.withType(Test) {
+    systemProperty 'file.encoding', 'UTF-8'
+    testLogging.showStandardStreams = true
+}
+}
