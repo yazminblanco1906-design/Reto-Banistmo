@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="Validación de documento PDF FATCA y CRS en Banistmo" tests="1" skipped="0" failures="1" errors="0" timestamp="2026-12-07T03:29:52" hostname="DESKTOP-K4JVETO" time="40.066">
+<testsuite name="Validación de documento PDF FATCA y CRS en Banistmo" tests="1" skipped="0" failures="1" errors="0" timestamp="2026-12-07T04:20:31" hostname="DESKTOP-K4JVETO" time="34.935">
   <properties/>
-  <testcase name="Descargar y validar el PDF de autocertificación para Persona Jurídica" classname="Validación de documento PDF FATCA y CRS en Banistmo" time="40.066">
+  <testcase name="Descargar y validar el PDF de autocertificación para Persona Jurídica" classname="Validación de documento PDF FATCA y CRS en Banistmo" time="34.935">
     <failure message="java.lang.AssertionError: &#13;&#10;Expected: an element that is present&#13;&#10;     but: no matching element found by [acceso a FATCA &amp; CRS located with: xpath: //a[contains(translate(@href,'ÁÉÍÓÚáéíóú','AEIOUaeiou'),'fatca') or contains(translate(@href,'ÁÉÍÓÚáéíóú','AEIOUaeiou'),'crs')] | //*[contains(translate(normalize-space(.), 'ÁÉÍÓÚáéíóú', 'AEIOUaeiou'), 'FATCA') and contains(translate(normalize-space(.), 'ÁÉÍÓÚáéíóú', 'AEIOUaeiou'), 'CRS')]] was not present" type="java.lang.AssertionError">java.lang.AssertionError: 
 Expected: an element that is present
      but: no matching element found by [acceso a FATCA &amp; CRS located with: xpath: //a[contains(translate(@href,'ÁÉÍÓÚáéíóú','AEIOUaeiou'),'fatca') or contains(translate(@href,'ÁÉÍÓÚáéíóú','AEIOUaeiou'),'crs')] | //*[contains(translate(normalize-space(.), 'ÁÉÍÓÚáéíóú', 'AEIOUaeiou'), 'FATCA') and contains(translate(normalize-space(.), 'ÁÉÍÓÚáéíóú', 'AEIOUaeiou'), 'CRS')]] was not present
@@ -18,7 +18,7 @@ Expected: an element that is present
 	at net.serenitybdd.screenplay.Actor.attemptsTo(Actor.java:211)
 	at net.serenitybdd.screenplay.Actor.attemptsTo(Actor.java:222)
 	at tasks.IrAFatcaCrs.performAs(IrAFatcaCrs.java:20)
-	at tasks.IrAFatcaCrs$ByteBuddy$hTKFFF2U.performAs$accessor$0k1fDIx8(Unknown Source)
+	at tasks.IrAFatcaCrs$ByteBuddy$D1ZNx6Iv.performAs$accessor$fvtUVa3K(Unknown Source)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -30,7 +30,7 @@ Expected: an element that is present
 	at net.thucydides.core.steps.StepInterceptor.testStepResult(StepInterceptor.java:205)
 	at net.thucydides.core.steps.StepInterceptor.intercept(StepInterceptor.java:93)
 	at net.thucydides.core.steps.ProxyConfiguration$InterceptorDispatcher.intercept(ProxyConfiguration.java:51)
-	at tasks.IrAFatcaCrs$ByteBuddy$hTKFFF2U.performAs(Unknown Source)
+	at tasks.IrAFatcaCrs$ByteBuddy$D1ZNx6Iv.performAs(Unknown Source)
 	at net.serenitybdd.screenplay.Actor.performTask(Actor.java:299)
 	at net.serenitybdd.screenplay.Actor.perform(Actor.java:274)
 	at net.serenitybdd.screenplay.Actor.attemptsTo(Actor.java:215)
@@ -50,9 +50,9 @@ Descargar y validar el PDF de autocertificación para Persona Jurídica(validaci
 --------------------------------------------------------------------------------
 [Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Starting Chrome driver instance with capabilities:
 [Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Capabilities {acceptInsecureCerts: false, browserName: chrome, goog:chromeOptions: {args: [remote-allow-origins=*], extensions: []}}
-dic. 06, 2026 10:29:59 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+dic. 06, 2026 11:20:36 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-dic. 06, 2026 10:29:59 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+dic. 06, 2026 11:20:36 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 [Test worker] ERROR  - 
   _____   ___   ___   _____     ___     _     ___   _      ___   ___  
